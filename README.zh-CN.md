@@ -66,11 +66,6 @@ scripts/                         # install, diagnostics, recording and tests
 docs/                            # setup, troubleshooting and GitHub publication
 ```
 
-验证结果：**101 项离线测试通过**，包括内置模型安装和网格加载。
-运行 `./scripts/test_offline.sh` 可执行模拟 SDK、跟踪器和机器人的测试。
-已验证的内容及其范围见[验证记录](docs/zh-CN/validation.md)。
-计划中的 HIL-SERL Vive 人工干预服务尚未在本仓库中实现。
-
 [GitHub 上传指南](docs/zh-CN/github_upload.md) ·
 [常见问题](docs/zh-CN/troubleshooting.md) ·
 [上游来源说明（英文）](UPSTREAM.md) · [许可证原文](LICENSE)

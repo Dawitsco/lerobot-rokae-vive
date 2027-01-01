@@ -68,12 +68,6 @@ scripts/                         # install, diagnostics, recording and tests
 docs/                            # setup, troubleshooting and GitHub publication
 ```
 
-Validation: **101 offline tests passed**, including bundled-model installation
-and mesh loading.
-Run `./scripts/test_offline.sh` for mocked SDK/tracker/robot tests. See
-[validation](docs/validation.md) for what has and has not been checked.
-HIL-SERL's proposed Vive intervention server is not implemented here yet.
-
 [GitHub upload instructions](docs/github_upload.md) ·
 [Troubleshooting](docs/troubleshooting.md) ·
 [Upstream attribution](UPSTREAM.md) · [License](LICENSE)
