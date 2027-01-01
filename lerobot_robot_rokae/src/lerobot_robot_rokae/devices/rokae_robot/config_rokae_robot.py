@@ -1,0 +1,48 @@
+#!/usr/bin/env python
+
+from dataclasses import dataclass, field
+
+from lerobot.cameras import CameraConfig
+from lerobot.robots.config import RobotConfig
+from enum import Enum
+
+class ControlMode(str, Enum):
+    JOINT_POSITION = "joint_position"
+    CARTESIAN_POSITION = "cartesian_position"
+    JOINT_IMPEDNACE = "joint_impedance"
+    CARTESIAN_IMPEDANCE = "cartesian_impedance"
+
+
+class CallbackMode(str, Enum):
+    JOINT_POS = "joint_pos"
+    CART_POS = "cart_pos"
+
+
+def infer_callback_mode(control_mode: ControlMode | str) -> CallbackMode:
+    if not isinstance(control_mode, ControlMode):
+        control_mode = ControlMode(control_mode)
+    joint_modes = {ControlMode.JOINT_POSITION, ControlMode.JOINT_IMPEDNACE}
+    return CallbackMode.JOINT_POS if control_mode in joint_modes else CallbackMode.CART_POS
+
+
+@RobotConfig.register_subclass("rokae_robot")
+@dataclass
+class RokaeRobotConfig(RobotConfig):
+    control_mode: ControlMode = ControlMode.JOINT_POSITION
+
+    # 控制循环频率（Hz）。在录制脚本中会由 dataset.fps 自动覆盖，用于计算 interpolate_time = 1.0 / fps。
+    control_loop_fps: int | None = None
+
+    # ZMQ server address
+    # TCP mode: "tcp://127.0.0.1:5555" (works on all platforms, supports cross-network)
+    # IPC mode (faster, Unix/Linux only): "ipc:///tmp/rokae_server_5555"
+    # Note: Windows does not support IPC, will automatically use TCP
+    # Default: Auto-generated based on OS (TCP on Windows, IPC on Unix/Linux)
+    zmq_address: str | None = None
+
+    # ZMQ server port (only used if zmq_address is None)
+    # Default: 5555
+    zmq_port: int = 5555
+
+    # cameras
+    cameras: dict[str, CameraConfig] = field(default_factory=dict)

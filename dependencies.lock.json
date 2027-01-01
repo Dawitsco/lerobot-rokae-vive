@@ -1,0 +1,14 @@
+{
+  "lerobot": {
+    "commit": "8fff0fde7c79f23a93d845d1a50e985de01f8b8a",
+    "url": "https://github.com/huggingface/lerobot.git"
+  },
+  "rokae_python_wrapper": {
+    "commit": "87ceb351f430c5dba17b06b8d4a1fadaee9865ea",
+    "url": "https://github.com/KyonWan/rokae_python_wrapper.git"
+  },
+  "third_party/libsurvive": {
+    "commit": "44b1e2f0cb95e5697bc0b86f58fd8520a813b713",
+    "url": "https://github.com/collabora/libsurvive.git"
+  }
+}

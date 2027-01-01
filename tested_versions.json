@@ -1,0 +1,13 @@
+{
+  "lerobot": "0.4.4",
+  "torch": "2.10.0",
+  "torchvision": "0.25.0",
+  "torchcodec": "0.10.0",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "pin": "4.1.0",
+  "pin-pink": "4.4.0",
+  "qpsolvers": "4.14.0",
+  "pyzmq": "27.3.0",
+  "pyorbbecsdk2": "2.1.4"
+}

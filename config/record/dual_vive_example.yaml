@@ -1,0 +1,32 @@
+# Fill in robot endpoints/mounting transforms; add verified camera configs as needed.
+resume: false
+display_data: false
+display_cameras: false
+robot:
+  type: bi_rokae_robot
+  left_control_mode: joint_position
+  right_control_mode: joint_position
+  left_zmq_port: 5555
+  right_zmq_port: 5556
+  cameras: {}
+teleop:
+  type: vive_tracker
+  mode: both
+  left_arm_token: WM1
+  right_arm_token: WM0
+  fps: 60.0
+  initialization:
+    enabled: false
+    home_poses:
+      left_arm: [0, 0, 0, 0, 0, 0]
+      right_arm: [0, 0, 0, 0, 0, 0]
+dataset:
+  repo_id: local/rokae_dual_vive
+  single_task: "Describe your task."
+  root: ./datasets/dual_vive
+  fps: 30
+  num_episodes: 0
+  episode_time_s: 300
+  push_to_hub: false
+  video: true
+  vcodec: h264

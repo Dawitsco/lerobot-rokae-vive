@@ -1,0 +1,9 @@
+[submodule "lerobot"]
+    path = lerobot
+    url = https://github.com/huggingface/lerobot.git
+[submodule "rokae_python_wrapper"]
+    path = rokae_python_wrapper
+    url = https://github.com/KyonWan/rokae_python_wrapper.git
+[submodule "third_party/libsurvive"]
+    path = third_party/libsurvive
+    url = https://github.com/collabora/libsurvive.git

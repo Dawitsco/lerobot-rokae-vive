@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_camera_orbbec"
+version = "0.1.0"
+description = "Orbbec RGB camera plugin for LeRobot"
+requires-python = ">=3.10"
+dependencies = ["lerobot>=0.4.4", "pyorbbecsdk2>=2.1.4,<3", "numpy>=1.24", "opencv-python-headless>=4.9"]
+
+[project.scripts]
+lerobot-orbbec-check = "lerobot_camera_orbbec.check_camera:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["lerobot_camera_orbbec*"]

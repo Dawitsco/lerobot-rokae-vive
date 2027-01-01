@@ -1,0 +1,8 @@
+# LeRobot dependencies are resolved from the pinned submodule's pyproject.toml.
+pyzmq>=26.2.1,<28
+msgpack>=1,<2
+scipy>=1.13,<2
+PyYAML>=6,<7
+pin-pink==4.4.0
+qpsolvers[open_source_solvers]==4.14.0
+pyspacemouse>=1.1

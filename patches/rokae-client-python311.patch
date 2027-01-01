@@ -1,0 +1,11 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -7,7 +7,7 @@
+ version = "0.1.0"
+ description = "High-level wrapper for Rokae official Python SDK"
+ readme = "README.md"
+-requires-python = ">=3.10,<3.11"
++requires-python = ">=3.10,<3.12"
+ license = {text = "Apache-2.0"}
+ authors = [
+     {name = "wanhao", email = "wanhao@rokae.com"}

@@ -1,0 +1,54 @@
+# Copy to single_vive.local.yaml and edit; local configs are ignored by Git.
+resume: false
+display_data: false
+display_cameras: true
+log_loop_timing_periodically: true
+robot:
+  type: rokae_robot
+  control_mode: joint_position
+  zmq_port: 5556
+  cameras:
+    wrist_1:
+      type: orbbec
+      serial_number: YOUR_WRIST_1_SERIAL
+      width: 640
+      height: 480
+      fps: 30
+      color_mode: rgb
+      pixel_format: AUTO
+    wrist_2:
+      type: orbbec
+      serial_number: YOUR_WRIST_2_SERIAL
+      width: 640
+      height: 480
+      fps: 30
+      color_mode: rgb
+      pixel_format: AUTO
+    external:
+      type: orbbec
+      serial_number: YOUR_EXTERNAL_SERIAL
+      width: 640
+      height: 480
+      fps: 30
+      color_mode: rgb
+      pixel_format: AUTO
+teleop:
+  type: vive_tracker
+  mode: wm0
+  fps: 60.0
+  R_tracker_world: [0.0, 0.0, 0.0]  # Calibrate to your mounting and lighthouse frame.
+  initialization:
+    enabled: false  # No homing or server drag-pose reset.
+    home_poses:
+      single_arm: [0, 0, 0, 0, 0, 0]  # Placeholder only; NEVER enable before replacing.
+dataset:
+  repo_id: local/rokae_vive
+  single_task: "Describe your task."
+  root: ./datasets/single_vive
+  fps: 30
+  num_episodes: 0  # Unlimited until stopped; use a positive value to cap.
+  episode_time_s: 300
+  reset_time_s: 60
+  push_to_hub: false
+  video: true
+  vcodec: h264
