@@ -1,3 +1,5 @@
+**English** | [简体中文](zh-CN/validation.md)
+
 # Packaging validation
 
 The recorder patch was checked against the downloaded public LeRobot v0.4.4
@@ -22,8 +24,9 @@ Validation results (2027-01-01):
   serials or user home paths are included in the staged main repository.
 
 The recursive clone check used local object caches, not a full fresh GitHub LFS
-transfer. Only a temporary validation repository was committed; the upload folder
-remains staged on main for the user's own initial commit and remote selection.
+transfer. At the time of this packaging check, only a temporary validation repository had
+been committed; the upload folder was staged on main for the user's initial commit
+and remote selection.
 
 A fresh conda dependency resolution/install, libsurvive compilation, vendor SDK
 binary loading and physical camera/robot operation still require validation on

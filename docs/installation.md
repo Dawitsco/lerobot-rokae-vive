@@ -1,3 +1,5 @@
+**English** | [简体中文](zh-CN/installation.md)
+
 # Installation
 
 ## Supported arrangement
@@ -13,8 +15,8 @@ Install Git, Git LFS, patch, compiler/build tools and the libsurvive dependencie
 listed in its guide. Then clone recursively and create the recording environment:
 
 ```bash
-git clone --recurse-submodules https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone --recurse-submodules https://github.com/Dawitsco/lerobot-rokae-vive.git
+cd lerobot-rokae-vive
 conda env create -f environment.yml
 conda activate rokae-vive
 ./scripts/setup/install.sh

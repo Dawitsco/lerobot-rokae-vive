@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Rokae + Vive teleoperation with LeRobot
 
 Record Rokae robot demonstrations using Vive trackers through **libsurvive**,
@@ -14,8 +16,8 @@ Vive does not require Pico's SDK.
 ## Installation
 
 ```bash
-git clone --recurse-submodules https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone --recurse-submodules https://github.com/Dawitsco/lerobot-rokae-vive.git
+cd lerobot-rokae-vive
 conda env create -f environment.yml
 conda activate rokae-vive
 ./scripts/setup/install.sh

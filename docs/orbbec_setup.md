@@ -1,3 +1,5 @@
+**English** | [简体中文](zh-CN/orbbec_setup.md)
+
 # Orbbec RGB cameras
 
 Two components are needed: our editable `lerobot_camera_orbbec` plugin and the

@@ -1,3 +1,5 @@
+**English** | [简体中文](zh-CN/recording.md)
+
 # Recording
 
 Start the robot server, calibrate the tracker and verify camera profiles first.

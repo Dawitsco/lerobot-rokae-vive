@@ -1,3 +1,5 @@
+**English** | [简体中文](zh-CN/robot_models.md)
+
 # Installing Rokae URDF models
 
 ## Bundled AR5-5_08R-W4C5C7-ZY2

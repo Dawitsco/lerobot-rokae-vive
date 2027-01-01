@@ -1,3 +1,5 @@
+**English** | [简体中文](zh-CN/vive_tracker_setup.md)
+
 # Vive trackers using libsurvive
 
 Our backend starts `bin/survive-cli` as a subprocess and reads its POSE stream.

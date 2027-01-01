@@ -1,8 +1,14 @@
+**English** | [简体中文](zh-CN/github_upload.md)
+
 # Upload this prepared repository to your GitHub
 
-The prepared folder is a separate Git repository on branch `main`. Files are
-staged for review; no initial commit, remote repository or push is created for
-you. Replace YOUR_USERNAME and YOUR_REPO below with your choices.
+The main repository is already published at
+https://github.com/Dawitsco/lerobot-rokae-vive. For updates to an existing clone,
+commit your changes and use `git push`; do not run `gh repo create` again.
+
+The steps below describe the initial publication of a NEW repository or fork.
+Replace YOUR_USERNAME and YOUR_REPO with your choices. The original prepared
+folder was a separate Git repository on branch `main`, staged for its first commit.
 
 ## Review and create the first commit
 
@@ -51,8 +57,9 @@ git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
 git push -u origin main
 ```
 
-Replace the clone URLs in README.md and docs/installation.md with your real URL,
-then commit and push that documentation change. No wrapper or LeRobot fork is
+For your own new repository, update the clone URLs in README.md, README.zh-CN.md
+and both language versions of the installation guide, then commit and push that
+documentation change. No wrapper or LeRobot fork is
 needed for this initial layout: the public pins plus tracked patches are sufficient.
 
 ## Verify what other users receive

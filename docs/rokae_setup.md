@@ -1,3 +1,5 @@
+**English** | [简体中文](zh-CN/rokae_setup.md)
+
 # Rokae server and robot model
 
 The server owns hardware access; the recording process uses its ZMQ interface.
