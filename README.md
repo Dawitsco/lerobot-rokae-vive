@@ -6,9 +6,9 @@ operation. Gripper commands are disabled in the Vive path. Optional OpenCV
 windows preview each recording camera.
 
 This repository contains the integration packages and public examples. LeRobot,
-the Rokae Python wrapper and libsurvive are pinned public Git submodules. Local
-calibration, camera serials, datasets and vendor-specific robot models are not
-included. The older Pico/SpaceMouse integrations remain as upstream components;
+the Rokae Python wrapper and libsurvive are pinned public Git submodules. The AR5-5_08R-W4C5C7-ZY2 URDF and original mesh package are bundled and
+automatically installed during setup. Local calibration, camera serials and
+datasets are not included. The older Pico/SpaceMouse integrations remain as upstream components;
 Vive does not require Pico's SDK.
 
 ## Installation
@@ -29,6 +29,7 @@ Continue with these guides before connecting hardware:
 3. [Vive trackers and libsurvive](docs/vive_tracker_setup.md)
 4. [Orbbec drivers and camera setup](docs/orbbec_setup.md)
 5. [Recording, previews and stop keys](docs/recording.md)
+6. [Bundled URDF and adding other robot models](docs/robot_models.md)
 
 Do not run the examples unchanged: configure IP addresses, robot model, payload,
 coordinate alignment and camera serials in ignored `*.local.yaml` copies.
@@ -58,13 +59,15 @@ third_party/libsurvive/           # pinned tracking backend submodule
 lerobot_teleoperator_rokae/        # Vive + shared processors; upstream teleoperators
 lerobot_robot_rokae/              # ZMQ robot integration and recording hooks
 lerobot_camera_orbbec/            # Orbbec RGB adapter and OpenCV preview
+assets/robot_models/              # versioned URDF and original mesh package
 config/                          # public single/dual-arm examples
 patches/                         # reproducible dependency changes
 scripts/                         # install, diagnostics, recording and tests
 docs/                            # setup, troubleshooting and GitHub publication
 ```
 
-Validation: **89 offline tests passed** using a clean recursive source checkout.
+Validation: **101 offline tests passed**, including bundled-model installation
+and mesh loading.
 Run `./scripts/test_offline.sh` for mocked SDK/tracker/robot tests. See
 [validation](docs/validation.md) for what has and has not been checked.
 HIL-SERL's proposed Vive intervention server is not implemented here yet.

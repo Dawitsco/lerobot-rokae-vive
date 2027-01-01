@@ -10,4 +10,6 @@ python -m pip install -e ./lerobot -r requirements-recording.txt
 python -m pip install --no-deps --no-build-isolation \
   -e ./rokae_python_wrapper -e ./lerobot_robot_rokae \
   -e ./lerobot_teleoperator_rokae -e ./lerobot_camera_orbbec
+# Install robot models only after all Python package installations succeed.
+python scripts/setup/install_robot_models.py
 printf '%s\n' 'Next: docs/vive_tracker_setup.md and docs/orbbec_setup.md (SDK wheel and optional desktop preview).'

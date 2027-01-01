@@ -47,21 +47,12 @@ local copy. Match both endpoints with `config/record/dual_vive_example.yaml`.
 
 ## Model and coordinate conventions
 
-The 7-axis IK path needs a URDF matching the exact robot-reported model. The user's
-`AR5-5_08R-W4C5C7-ZY2` model was supplied separately and is not in the public wrapper
-commit. Obtain the matching URDF from Rokae, then install the kinematic model:
-
-```bash
-python scripts/setup/import_urdf.py /path/to/your/model.urdf \
-  --model AR5-5_08R-W4C5C7-ZY2
-```
-
-This copies a parsed URDF into the wrapper's model directory and, where needed,
-renames `flan_link` to the model-qualified flange name. It refuses overwrites.
-Mesh assets are not imported: the Pink kinematic loader does not need them;
-visualization/collision tools need the original model package and mesh paths.
-This does not establish agreement with the physical robot. Keep local models
-out of dependency commits unless you have redistribution rights.
+The 7-axis IK path needs a URDF matching the exact robot-reported model.
+`AR5-5_08R-W4C5C7-ZY2`, including its original description package and meshes,
+is bundled in this main repository and installed automatically by setup.
+For an existing installation, run `python scripts/setup/install_robot_models.py`.
+See [robot model installation](robot_models.md) for lookup verification, importing
+other Rokae URDFs, optional mesh packages and adding models to future setups.
 
 Cartesian robot feedback is xyz meters + extrinsic xyz Euler radians in robot
 base coordinates. Configured home poses use xyz millimeters + extrinsic xyz Euler

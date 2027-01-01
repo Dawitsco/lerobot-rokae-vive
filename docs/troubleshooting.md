@@ -12,7 +12,7 @@
 | `known devices: []` / stale tracker | Pairing, USB rules, lighthouse visibility, calibration, CLI output |
 | `Another survive-cli process` | Stop manual CLI/other tracker consumers before recording |
 | Robot info timeout | Server environment running, IPC/TCP address and port match |
-| Missing `AR5-5_08R-W4C5C7-ZY2` URDF | Import your vendor-provided model as described in rokae_setup.md |
+| Missing `AR5-5_08R-W4C5C7-ZY2` URDF | Run scripts/setup/install_robot_models.py; see robot_models.md for other models |
 | Native SDK ABI error | Server binary is Python 3.10; use server environment, not recording Python 3.11 |
 | Wrong direction or unexpected distance | Check frames/calibration, R_tracker_world, tool offset and units |
 | Reset moves robot unexpectedly | Explicitly disable initialization to skip legacy server reset; do not omit it |

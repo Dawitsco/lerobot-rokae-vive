@@ -28,3 +28,13 @@ remains staged on main for the user's own initial commit and remote selection.
 A fresh conda dependency resolution/install, libsurvive compilation, vendor SDK
 binary loading and physical camera/robot operation still require validation on
 the target workstation. Environment specifications are not a complete lockfile.
+
+## Bundled robot model update
+
+The expanded suite passed 101 offline tests. The 12 added checks cover repeatable
+installation, dry runs, conflict preservation, setup ordering, importing another
+model/package, URDF normalization and complete mesh resolution. Pinocchio loaded
+the bundled model with 7 configuration/velocity dimensions and all eight visual
+and collision mesh objects. The original and adapted URDFs differ only in the
+flange identifier. Both decimal and normalized robot model names resolve in the
+wrapper. No robot motion or hardware connection was used for these checks.

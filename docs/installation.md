@@ -23,7 +23,9 @@ source scripts/env.sh
 
 The installer verifies `dependencies.lock.json`, applies patches idempotently,
 installs LeRobot from its submodule, resolves recording dependencies, and installs
-our three integration packages plus the wrapper in editable mode. Nothing is
+our three integration packages plus the wrapper in editable mode. After those
+steps succeed, it copies the [bundled URDF and mesh assets](robot_models.md) into
+the wrapper model directory. Nothing is
 installed into another conda environment. It does not build libsurvive, install
 USB rules, install the Orbbec SDK wheel or start hardware; follow the linked guides.
 
